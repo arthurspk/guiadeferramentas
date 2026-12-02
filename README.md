@@ -115,6 +115,7 @@ Abaixo você encontrará ferramentas e extensões para te auxiliar e ajudar no s
 - [CSS Formatter](https://www.cleancss.com/css-beautify/) - Retire a minificação e formate o código CSS <br>
 - [CSS Minifier](https://cssminifier.com/) - Conversor de código CSS para CSS minificado <br>
 - [CSS W3.org](https://jigsaw.w3.org/css-validator/) - Validar CSS <br>
+- [DataSimula](https://datasimula.com/) - Gere tabelas relacionadas para testes no navegador e exporte em CSV, JSON ou SQL para SQLite <br>
 - [Debuggex: Online visual regex tester. JavaScript, Python, and PCRE](https://www.debuggex.com) - Construa e teste expressões regulares <br>
 - [docsify](https://docsify.js.org/#/) - Crie docs incríveis de projetos <br>
 - [EasyForms](https://easyforms.vercel.app/) - API open source que permite criação formulários de contato com HTML puro <br>
